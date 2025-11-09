@@ -1,0 +1,20 @@
+{
+  "name": "svelte-pluging-go-script",
+  "version": "0.0.1",
+  "description": "Svelte plugin for go scripts",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "svelte",
+    "plugin",
+    "go"
+  ],
+  "type": "module",
+  "author": "thlcodes",
+  "license": "MIT",
+  "dependencies": {
+    "svelte": "^5.43.4"
+  }
+}
